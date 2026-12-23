@@ -14,6 +14,8 @@
 ---
 <!-- LIANGSHUYUAN:BADGE:END -->
 
+简体中文 | [English](README.en.md)
+
 # 豆油—豆粕产业链套利
 
 [研究报告](研究报告.md) · [提交页项目说明](提交页项目说明.md) · [提交验收清单](提交验收清单.md) · [冻结规则](研究协议.md) · [样本外图表](results/local/样本外与失效案例.png)
@@ -62,3 +64,14 @@ QuantStudio 已从实际工作台会话回放并通过验收。`--mode quantstud
 ```powershell
 & 'D:\Anaconda3\envs\quantworld\python.exe' -B -X utf8 -u .\run_research.py --mode quantstudio
 ```
+
+## 风险边界、社区声明与开源协议
+
+- **数据来源**：DCE soybean oil (Y) and soybean meal (M) futures contracts and inventory snapshots sourced via PandaData (`data/`).
+- **核心假设**：Crush-chain economic linkages bound long-run Y/M price relationships; contract rolls and trade fills follow the frozen protocol (`研究协议.md`).
+- **关键参数**：Spread hedge ratios, entry/exit z-score thresholds, fundamental constraint filters, holding caps, and commission/slippage schedules.
+- **适用限制**：Single industrial pair (oil/meal) results may not generalize to other commodity chains; structural supply-demand shifts can break historical spread bands.
+- **风险边界**：Commodity spread strategies still face margin calls, divergent limit moves, and delivery-month basis risk; for research and educational use only.
+- **非投资建议声明**：本仓库内容仅用于量化研究与教育学习，**不构成任何投资建议**、交易要约或收益承诺；历史回测与样本研究不代表未来表现。
+- **社区项目状态**：本项目由量枢院（PandaAI 生态下的 AI 量化研究共创社区，非 QuantSkills 下属机构）成员 **Stephen_** 共创贡献，属于 QuantSkills 社区项目（Community Project），未宣称获得 QuantSkills 官方认证或背书。
+- **开源协议**：本项目采用 [GNU GPL-3.0-only](LICENSE) 开源协议。
